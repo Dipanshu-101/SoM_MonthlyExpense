@@ -7,6 +7,7 @@ This is a ML Project named "KharchaKitna" which will predict the Monthlty Expens
 for this model is intutively prepared by myself by taking expenses ideas for fellow batchmates.It consists of 200 data points. It takes account
 of various factors(mention as columns of CSV File) like:-
 
+
 MessTaken :- Opted for Mess or Not.(1 means opted ✅ / 0 means not opted ❌)                     
 
 NOTE :- If you have opted for mess then your monthly mess amount will be not included with the MonthlyExpense, since it is already paid at the start of the Semester.
