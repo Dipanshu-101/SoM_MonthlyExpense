@@ -1,6 +1,7 @@
 # Monthly Expenses Predictor namely "KharchaKitna"
 LINK for the Web App of this deployed ML Mode :- https://iiitdmj-student-monthly-expense-predictor-kharchakitna.streamlit.app/
 
+
 ## About the project
 This is a ML Project named "KharchaKitna" which will predict the Monthlty Expense of a student (specially of our IIITDMJ Campus) The dataset 
 for this model is intutively prepared by myself by taking expenses ideas for fellow batchmates.It consists of 200 data points. It takes account
